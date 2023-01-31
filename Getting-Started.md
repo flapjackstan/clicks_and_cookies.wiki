@@ -4,3 +4,4 @@
 4. Run `poetry install` to download dependencies and create the virtual environment
 5. Run `poetry shell` to activate the environment
 6. You are ready to develop!
+7. To run the server, navigate to `clicks_and_clicks/taza/` and run `python manage.py runserver` then open the browser to `http://127.0.0.1:8000/` or the associated ip and port specified

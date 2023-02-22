@@ -8,4 +8,6 @@
 8. `brew install node`
 9. use the below command to install reactstrap and bootstrap in the project:
 `npm install reactstrap bootstrap`
-10. `npm start` in frontend dir
+10. To make requests to the API endpoints on the backend server of Django, we will need to install Axios
+`npm install axios`
+11. `npm start` in frontend dir

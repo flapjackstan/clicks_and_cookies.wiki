@@ -13,7 +13,9 @@
 `npm install reactstrap bootstrap`
 3. To make requests to the API endpoints on the backend server of Django, we will need to install Axios
 `npm install axios`
-4. `npm start` in frontend dir
+4. Another package we need for routing:
+`npm install react-router-dom` 
+5. `npm start` in frontend dir
 
 ## Potential Errors
 > If you see error `The SECRET_KEY setting must not be empty` in the backend console; ensure step 6 was complete. 
